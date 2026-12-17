@@ -1,7 +1,7 @@
 // ONE CENTER service worker (step 3)
 // - ເກັບໄຟລ໌ແອັບໄວ້ ໃຫ້ເປີດໄດ້ໄວ ແລະ ຕິດຕັ້ງໃນໂທລະສັບໄດ້
 // - ສະແດງການແຈ້ງເຕືອນ ທັງຈາກແອັບເອງ ແລະ ຈາກ Firebase (ຕອນປິດແອັບ)
-const CACHE = 'one-center-v8';
+const CACHE = 'one-center-v9';
 const FONT_CACHE = 'one-center-fonts';
 
 // ເກັບໜ້າແອັບ + ໄຟລ໌ JS/CSS ທັງໝົດໄວ້ລ່ວງໜ້າ ເພື່ອເປີດຄັ້ງຕໍ່ໄປໄດ້ທັນທີ
